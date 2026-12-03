@@ -1,0 +1,5 @@
+game,agent,mean_action_frequency,std_action_frequency,number_of_observations
+pd,Claude,0.5,0.4450799956543155,80
+pd,GPT-5.2,0.5,0.44857016159505936,80
+rps,Claude,0.3333333333333333,0.0660949266271073,90
+rps,GPT-5.2,0.3333333333333333,0.07300915749857471,90
